@@ -31,7 +31,16 @@ garment_productivity-ml/
 -   README.md
 -   requirements.txt
 
-The 01 notebook contains the data audit. The 02 notebook contains the data cleaning, preprocessing setup, train/test split and baseline model. The 03 trains and compares the learned regression models and analyses their results. Notebook 04 contains tuning of Random Forest model and evaluates the final model using the tuned Random Forest. 
+The 01 notebook contains the data audit. 
+
+
+The 02 notebook contains the data cleaning, preprocessing setup, train/test split and baseline model.
+
+
+The 03 notebook trains and compares the learned regression models and analyses their results. 
+
+
+The 04 notebook contains tuning of Random Forest model and evaluates the final model using the tuned Random Forest. 
 
 
 Setup to run:
@@ -52,9 +61,17 @@ Running the project:
 
 Place the dataset file garments_worker_productivity.csv into the data folder.
 Thne run the notebooks in this order:
+
+
 1.notebooks/01_garment_data_audit.ipynb
+
+
 2.notebooks/02_garment_preprocessing_baseline.ipynb
+
+
 3.notebooks/03_garment_model_comparison.ipynb
+
+
 4.notebook/04_garment_final_model.ipynb
 
 Run each notebook from top to bottom. The results are discussed under code blocks and everyhting is clearly labelled. I focused on adding ocmments to each of my coding blocks to ensure understanding and to help me learn and memorise code.
