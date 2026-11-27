@@ -1,20 +1,22 @@
 # garment-productivity-ml
 
-Machine Learning portfolio project predicting garment production team productivity using workplace and production data.
+# Machine Learning portfolio project predicting garment production team productivity using workplace and production data.
 
-Project Overview:
+
+## Project:
 
 For this project, I am looking at whether workplace and production information can be used to predict how prodctuive a garment production team can actually be. This is a regression porblem becuase the values I am trying to predict are numerical.
 
 
-Dataset:
+## Dataset:
 
 The dataset I am using is the Productivity of Garment Employees from the UCI Mahcine Learning Repository. The dataset is kept locally inside data folder and ingored by Git. More information is included in the data/README.md.
 
 Productivity Prediction of Garment Employees [Dataset]. (2020). UCI Machine Learning Repository, CC BY 4.0 licence.
 https://doi.org/10.24432/C51S6D
 
-Project Structure:
+
+## Project Structure:
 
 garment_productivity-ml/
 |
@@ -43,7 +45,7 @@ The 03 notebook trains and compares the learned regression models and analyses t
 The 04 notebook contains tuning of Random Forest model and evaluates the final model using the tuned Random Forest. 
 
 
-Setup to run:
+## Setup to run:
 
 The project uses Python 3.13.0
 
@@ -57,7 +59,7 @@ The project uses Python 3.13.0
     python -m pip install -r requirments.txt
 
 
-Running the project:
+## Running the project:
 
 Place the dataset file garments_worker_productivity.csv into the data folder.
 Thne run the notebooks in this order:
